@@ -12,7 +12,7 @@
     <tbody>
         {% for product in products %}
             <tr>
-                <td>{{ loop.index }}</td>
+                <td>{{ forloop.counter0 }}</td>
                 <td>{{ product.name }}</td>
                 <td>{{ product.count }}</td>
             </tr>
